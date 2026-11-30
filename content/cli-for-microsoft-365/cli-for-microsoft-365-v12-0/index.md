@@ -13,7 +13,7 @@ tags:
   - SharePoint Embedded
   - SPFx
   - Teams
-type: popular
+type: regular
 ---
 
 We're excited to announce CLI for Microsoft 365 v12.0, a new major release that brings support for SharePoint Framework v1.24, safer defaults, more secure token storage, and a set of new commands. [CLI for Microsoft 365](https://aka.ms/cli-m365) is a cross-platform command-line tool that allows you to manage your Microsoft 365 tenant and SharePoint Framework projects. As with every major version, this release also includes breaking changes, so take a moment to review them before you upgrade.
