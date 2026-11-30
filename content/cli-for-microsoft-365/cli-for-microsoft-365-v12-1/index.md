@@ -1,8 +1,8 @@
 ---
 title: CLI for Microsoft 365 v12.1
-date: 2026-11-02T01:00:00.000Z
-author: Jasey Waegebaert
-githubname: jwaegebaert
+date: 2026-11-30T01:00:00.000Z
+author: Adam Wójcik
+githubname: adam-it
 categories:
   - CLI for Microsoft 365
 images:
@@ -15,7 +15,7 @@ tags:
 type: popular
 ---
 
-CLI for Microsoft 365 v12.1 builds on the latest major release with improvements across SharePoint, Entra, Viva, and SPFx. This release continues the migration to Zod schema validation, makes it easier to follow least-privilege practices, and brings support for the latest SPFx v1.24 release. [CLI for Microsoft 365](https://aka.ms/cli-m365) remains the cross-platform tool you rely on to manage your Microsoft 365 tenant and SharePoint Framework projects.
+CLI for Microsoft 365 v12.1 builds on the latest minor release with improvements across SharePoint, Entra, Viva, and SPFx. This release continues the migration to Zod schema validation, makes it easier to follow least-privilege practices, and brings support for the latest SPFx v1.24 release. [CLI for Microsoft 365](https://aka.ms/cli-m365) remains the cross-platform tool you rely on to manage your Microsoft 365 tenant and SharePoint Framework projects.
 
 > Explore the [release notes](https://pnp.github.io/cli-microsoft365/beta/about/release-notes/#v1210) to see every detail that landed in v12.1.
 
@@ -23,9 +23,9 @@ CLI for Microsoft 365 v12.1 builds on the latest major release with improvements
 
 ### SharePoint Framework v1.24.2 support
 
-SPFx keeps moving forward, and your CLI tooling should keep pace. With v12.1, the SPFx commands in CLI for Microsoft 365 support SPFx v1.24.2 ([#7708](https://github.com/pnp/cli-microsoft365/issues/7708)), helping you bring your projects up to date and check that your development environment is ready.
+SPFx keeps moving forward, and your CLI tooling should keep pace. With v12.1, the SPFx commands in CLI for Microsoft 365 support SPFx v1.24.2, helping you bring your projects up to date and check that your development environment is ready.
 
-The SPFx v1.24 release introduced Copilot UX components into general availability, updated the React runtime to React 18.3.1, and added support for Node.js 24 and 26. If you’re upgrading a React-based solution, remember to look beyond package updates and test it in every host where it runs.
+The SPFx v1.24 release introduced Copilot UX components into general availability, updated the React runtime to React 18.3.1.
 
 To get step-by-step guidance on upgrading your project to SPFx v1.24.2, run this command from the root of your project:
 
@@ -41,29 +41,23 @@ m365 spfx doctor --spfxVersion 1.24.2 --output text
 
 For additional options and response details, see [spfx project upgrade](https://pnp.github.io/cli-microsoft365/cmd/spfx/project/project-upgrade/) and [spfx doctor](https://pnp.github.io/cli-microsoft365/cmd/spfx/spfx-doctor/).
 
-### Continued migration to Zod schema validation
-
-We’re continuing to move commands to Zod-based schema validation, bringing more consistent option validation and clearer errors when something is off. In this release, the migration covers `spo group` ([#7329](https://github.com/pnp/cli-microsoft365/issues/7329)), `spo propertybag` and `spo roledefinition` ([#7337](https://github.com/pnp/cli-microsoft365/issues/7337)), and `spo eventreceiver` and `spo externaluser` ([#7325](https://github.com/pnp/cli-microsoft365/issues/7325)).
-
-We’ve also migrated `spo folder` ([#7328](https://github.com/pnp/cli-microsoft365/issues/7328)), `spo file` ([#7327](https://github.com/pnp/cli-microsoft365/issues/7327)), and `spo page` ([#7336](https://github.com/pnp/cli-microsoft365/issues/7336)) commands, along with SPFx ([#7318](https://github.com/pnp/cli-microsoft365/issues/7318)), Viva ([#7358](https://github.com/pnp/cli-microsoft365/issues/7358)), and `entra app` commands ([#6890](https://github.com/pnp/cli-microsoft365/issues/6890)).
-
 ### More guidance for least-privilege permissions
 
-You can now find minimal-permission guidance for `spo listitem record` commands ([#7486](https://github.com/pnp/cli-microsoft365/issues/7486)), `spo listitem` commands ([#7488](https://github.com/pnp/cli-microsoft365/issues/7488)), and related `spo listitem` commands ([#7487](https://github.com/pnp/cli-microsoft365/issues/7487)). We’ve also added this guidance for Viva Engage community commands ([#7536](https://github.com/pnp/cli-microsoft365/issues/7536)), making it easier to grant your app registrations only the access they need.
+You can now find minimal-permission guidance for `spo listitem record` commands, `spo listitem` commands, and related. We’ve also added this guidance for Viva Engage community commands, making it easier to grant your app registrations only the access they need.
 
 ### Fixed CSV parsing in SharePoint list item commands
 
-CSV parsing has been fixed in [`spo listitem batch add`](https://pnp.github.io/cli-microsoft365/beta/cmd/spo/listitem/listitem-batch-add), [`spo listitem batch remove`](https://pnp.github.io/cli-microsoft365/beta/cmd/spo/listitem/listitem-batch-remove), and [`spo listitem batch set`](https://pnp.github.io/cli-microsoft365/beta/cmd/spo/listitem/listitem-batch-set) ([#7693](https://github.com/pnp/cli-microsoft365/issues/7693)). Batch operations can now process CSV input as expected.
+CSV parsing has been fixed in [`spo listitem batch add`](https://pnp.github.io/cli-microsoft365/beta/cmd/spo/listitem/listitem-batch-add), [`spo listitem batch remove`](https://pnp.github.io/cli-microsoft365/beta/cmd/spo/listitem/listitem-batch-remove), and [`spo listitem batch set`](https://pnp.github.io/cli-microsoft365/beta/cmd/spo/listitem/listitem-batch-set). Batch operations can now process CSV input as expected.
 
 ### More useful results from `spo user get`
 
-The [`spo user get`](https://pnp.github.io/cli-microsoft365/beta/cmd/spo/user/user-get) command now returns the Microsoft Entra object ID for the retrieved SharePoint user ([#7696](https://github.com/pnp/cli-microsoft365/issues/7696)). This gives you another useful identifier when connecting SharePoint user information with Microsoft Entra.
+The [`spo user get`](https://pnp.github.io/cli-microsoft365/beta/cmd/spo/user/user-get) command now returns the Microsoft Entra object ID for the retrieved SharePoint user. This gives you another useful identifier when connecting SharePoint user information with Microsoft Entra.
 
 ### Improved command input and escaping
 
-We’ve relaxed GUID validation for Microsoft 365 entity IDs in command options ([#7678](https://github.com/pnp/cli-microsoft365/issues/7678)), so valid entity IDs are less likely to be rejected by overly strict validation.
+We’ve relaxed GUID validation for Microsoft 365 entity IDs in command options, so valid entity IDs are less likely to be rejected by overly strict validation.
 
-We also fixed double escaping of apostrophes in [`teams chat get`](https://pnp.github.io/cli-microsoft365/beta/cmd/teams/chat/chat-get), [`entra m365group recyclebinitem list`](https://pnp.github.io/cli-microsoft365/beta/cmd/entra/m365group/m365group-recyclebinitem-list), and [`spo page add`](https://pnp.github.io/cli-microsoft365/beta/cmd/spo/page/page-add) ([#7706](https://github.com/pnp/cli-microsoft365/issues/7706)). Names and text containing apostrophes are now handled as intended.
+We also fixed double escaping of apostrophes in [`teams chat get`](https://pnp.github.io/cli-microsoft365/beta/cmd/teams/chat/chat-get), [`entra m365group recyclebinitem list`](https://pnp.github.io/cli-microsoft365/beta/cmd/entra/m365group/m365group-recyclebinitem-list), and [`spo page add`](https://pnp.github.io/cli-microsoft365/beta/cmd/spo/page/page-add). Names and text containing apostrophes are now handled as intended.
 
 ## Keep the momentum going
 
