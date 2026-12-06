@@ -117,6 +117,8 @@ Posts published during 27 November-4 December (UTC) on both blog platforms.
 
 ### Microsoft 365 and Power Platform Community Blog
 
+* [Test SharePoint and Dataverse access in a knowledge assistant](https://pnp.github.io/blog/post/test-sharepoint-dataverse-knowledge-assistant/) by [Moez Zhioua](https://github.com/moez552/) - 3 December
+* [One Copilot Studio agent for chat and phone: keeping phone habits out of the chat window](https://pnp.github.io/blog/post/copilot-studio-customer-conversation-voice-and-chat-tabs/) by [Elliot Margot](https://github.com/OwnOptic/) - 1 December
 * [CLI for Microsoft 365 v12.1](https://pnp.github.io/blog/cli-for-microsoft-365/cli-for-microsoft-365-v12-1/) by [Adam Wójcik](https://github.com/adam-it/) - 30 November
 
 ---
