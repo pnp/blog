@@ -39,7 +39,7 @@ Latest news from Microsoft on Copilot, Microsoft 365 and Power Platform, a commu
 Latest news from Microsoft about Microsoft 365 Copilot, Copilot Cowork, Microsoft IQ, Copilot Studio and more, a community group photo, followed by these demos:
 
 * [Pamela Fox](https://www.linkedin.com/in/pamelafox/) - What's new in Foundry IQ
-* [Kamal Shree Soundirapandian](https://www.linkedin.com/in/kamalshree/) - Better Prompts, Smarter Workflows, Lower Costs in Microsoft Copilot
+* [Garry Trinder](https://www.linkedin.com/in/garry-trinder/) - Introduction to Copilot Managed Runtime
 * [Paolo Pialorsi](https://www.linkedin.com/in/paolopialorsi/) - Governing Work IQ with Agent 365
 
 ### Copilot, Microsoft 365 & Power Platform community call - 10 December
