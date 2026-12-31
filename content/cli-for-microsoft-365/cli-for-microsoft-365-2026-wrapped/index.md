@@ -8,7 +8,7 @@ categories:
 images:
   - images/banner-cli-m365.png
 tags: [CLI for Microsoft 365]
-type: regular
+type: popular
 ---
 
 [CLI for Microsoft 365](https://aka.ms/cli-m365) is a cross-platform command-line tool that allows you to manage your Microsoft 365 tenant and SharePoint Framework projects. 2026 was a big year for us: a new major version, a whole new area of Outlook commands, our first commands for managing agents, and more downloads than ever before. Let's unwrap it!
