@@ -35,7 +35,7 @@ Outlook got the most new commands this year (15), closely followed by SharePoint
 In November we released v12, our major release of the year. Major releases are our chance to make changes that we can't make in a minor version, and this time we focused on keeping your data and credentials safe:
 
 - **Your tokens are stored securely.** The CLI now keeps them in the credential store of your operating system instead of in a plain JSON file.
-- **Removed items go to the recycle bin.** If you really want to delete something permanently, use the new `--permanent` flag.
+- **Safer removal defaults for SharePoint and SharePoint Embedded.** Removed items now go to the recycle bin by default. To delete something permanently, use the new `--permanent` flag.
 - **Existing files aren't overwritten by accident.** `spo file add` only replaces a file when you specify `--overwrite`.
 
 v12 contains 10 breaking changes in total. If you haven't upgraded yet, the [v12 upgrade guidance](https://pnp.github.io/cli-microsoft365/v12-upgrade-guidance) lists each of them with the exact steps to update your scripts. You can also read more in the [v12.0 release blog post](https://pnp.github.io/blog/cli-for-microsoft-365/cli-for-microsoft-365-v12-0/).
