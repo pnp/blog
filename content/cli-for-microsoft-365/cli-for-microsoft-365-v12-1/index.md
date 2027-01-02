@@ -12,7 +12,7 @@ tags:
   - SharePoint
   - SharePoint Framework
   - SPFx
-type: popular
+type: regular
 ---
 
 CLI for Microsoft 365 v12.1 builds on the latest minor release with improvements across SharePoint, Entra, Viva, and SPFx. This release continues the migration to Zod schema validation, makes it easier to follow least-privilege practices, and brings support for the latest SPFx v1.24 release. [CLI for Microsoft 365](https://aka.ms/cli-m365) remains the cross-platform tool you rely on to manage your Microsoft 365 tenant and SharePoint Framework projects.
